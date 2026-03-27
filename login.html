@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportV - Login Admin</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2" style="background: rgba(239, 68, 68, 0.15);"></div>
+
+    <div class="card glass-effect" style="width: 100%; max-width: 400px; padding: 3rem 2.5rem; border-radius: 20px;">
+        <div style="text-align: center; margin-bottom: 2.5rem;">
+            <div class="logo" style="justify-content: center; margin-bottom: 12px; font-size: 2.2rem;">
+                <i class='bx bx-football'></i> Sport<span>V</span>
+            </div>
+            <h2 style="font-size: 1.3rem; color: var(--text-muted); font-weight: 500;">Login Portal Admin</h2>
+        </div>
+
+        <form id="login-form">
+            <div class="input-group" style="margin-bottom: 1.2rem;">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukkan username" required autocomplete="off">
+            </div>
+            <div class="input-group" style="margin-bottom: 2rem;">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%;">Masuk <i class='bx bx-log-in'></i></button>
+            
+            <p id="error-msg" style="color: var(--danger-color); text-align: center; margin-top: 15px; font-size: 0.9rem; display: none; font-weight: 500; background: rgba(239, 68, 68, 0.1); padding: 8px; border-radius: 8px;">Username atau password salah!</p>
+            <p style="text-align:center; font-size:0.8rem; color:var(--text-muted); margin-top:15px;">Hint: Admin | 12345</p>
+        </form>
+
+        <div style="text-align: center; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 2rem;">
+            <a href="index.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.95rem; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; transition: 0.3s;" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='var(--text-muted)'">
+                <i class='bx bx-arrow-back'></i> Kembali ke Web Utama
+            </a>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
